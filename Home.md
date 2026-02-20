@@ -1,3 +1,3 @@
 進行状況のまとめ
 
-[2026/02/20](https://github.com/ieee0824/transcript-go/wiki/2026%E2%80%9002%E2%80%9020-22:00-(JST))
+* [2026/02/20](https://github.com/ieee0824/transcript-go/wiki/2026%E2%80%9002%E2%80%9020-22:00-(JST))
